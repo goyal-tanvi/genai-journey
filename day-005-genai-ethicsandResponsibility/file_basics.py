@@ -45,3 +45,5 @@ def square_num(num):
 
 nums=[1,2,3,4,7,8]
 print(square_num(nums))
+
+
