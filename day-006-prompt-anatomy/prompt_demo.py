@@ -1,6 +1,6 @@
 prompt = """ You are data extraction assistant.
 Extract the product name and price from review below.
-Use only the review text , if price is missing , return null .
+Use only the review text ,if price is missing ,return null .
 
 Return JSON :{"product":"...","price": <number>}
 

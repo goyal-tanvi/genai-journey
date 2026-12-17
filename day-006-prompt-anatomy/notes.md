@@ -43,3 +43,5 @@ the same idea as parameterized queries in SQL. One caveat: separation reduces th
 
 Java parallel: map.computeIfAbsent(key, k -> new ArrayList<>()).add(w).
 In Python, groups.setdefault(key, []).append(w) does the same in one line.
+
+Token is chunk of text longer text means more token and you pay for input token and o/t token .
