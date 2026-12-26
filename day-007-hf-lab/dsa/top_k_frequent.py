@@ -2,8 +2,7 @@ def top_k_frequent(nums,k):
     count={}
     for n in nums:
         count[n]=count.get(n,0)+1
-    ordered=sorted(count, key=count.get, reverse=True)
-    return ordered[:k]
+    return sorted(count, key=count.get, reverse=True)[:k]
 
 
 
